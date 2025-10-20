@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Countries</title>
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+            integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+            crossorigin="anonymous"
+            referrerpolicy="no-referrer"
+        >
+        <link rel="stylesheet" href="./css/main.css">
+    </head>
+    <body>
+        <div class="container">
+            <h1 class="rest-title">Rest Countries</h1>
+            <div class="navbar">
+                <form>
+                    <input type="text" id="search" placeholder="Search country...">
+                    <button class="btn" type="submit">Search</button>
+                </form>
+                <select id="region-filter">
+                    <option value="">All Regions</option>
+                    <option value="Africa">Africa</option>
+                    <option value="Americas">America</option>
+                    <option value="Asia">Asia</option>
+                    <option value="Europe">Europe</option>
+                    <option value="Oceania">Oceania</option>
+                    <option value="Antarctic">Antarctic</option>
+                </select>
+                <button class="sort-btn">Sorted Aa-Zz</button>
+                <div class="dark-mode">
+                    <i class="fa-solid fa-moon" id="dark"></i>
+                    <i class="fa-solid fa-sun" id="light"></i>
+                </div>
+            </div>
+            <div class="🤚 loader">
+                <div class="👉"></div>
+                <div class="👉"></div>
+                <div class="👉"></div>
+                <div class="👉"></div>
+                <div class="🌴"></div>
+                <div class="👍"></div>
+            </div>
+            <div class="countries"></div>
+        </div>
+        <script src="./js/main.js"></script>
+    </body>
+</html>
